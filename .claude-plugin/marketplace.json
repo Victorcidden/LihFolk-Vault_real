@@ -1,0 +1,12 @@
+
+{
+  "name": "lihfolk-marketplace",
+  "owner": {
+    "name": "LihFolk"
+  },
+  "metadata": {
+    "description": "LihFolk Roblox development knowledge and tools",
+    "version": "1.0.0"
+  },
+  "plugins": []
+}
